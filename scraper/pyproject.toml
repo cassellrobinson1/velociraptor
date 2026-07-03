@@ -1,0 +1,42 @@
+[project]
+name = "velociraptor-scraper"
+version = "0.1.0"
+description = "Scholarship ingestion worker for the Velociraptor scholarship app."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Velociraptor" }]
+
+dependencies = [
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "PyYAML>=6.0",
+    "supabase>=2.5",
+    "beautifulsoup4>=4.12",
+    "tenacity>=8.3",
+    "typer>=0.12",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "pytest-asyncio>=0.23", "ruff>=0.5"]
+
+[project.scripts]
+scraper-cli = "scraper.pipeline:app"
+admin-cli   = "admin.cli:app"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["scraper*", "admin*"]
+
+[tool.setuptools.package-data]
+"scraper" = ["data/*.yaml"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
