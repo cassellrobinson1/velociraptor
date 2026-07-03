@@ -1,0 +1,54 @@
+[
+    {
+        "name": "ADOLFO S.",
+        "minimum_gwa": 2,
+        "minimum_units_required": 15,
+        "allowed_bad_grades": {
+          "4": false,
+          "5": false,
+          "INC": false
+        },
+        "maximum_family_income": 200000,
+        "total_receivable": 78000,
+        "url": "www.scholarship.com"
+      },
+      {
+        "name": "SUZARA FOUNDATION, INC. SCHOLARSHIP",
+        "minimum_gwa": 2,
+        "minimum_units_required": 15,
+        "allowed_bad_grades": {
+          "4": false,
+          "5": false,
+          "INC": false
+        },
+        "maximum_family_income": 200000,
+        "total_receivable": 78000,
+        "url": "www.scholarship.com"
+      },
+      {
+        "name": "INC. SCHOLARSHIP",
+        "minimum_gwa": 2,
+        "minimum_units_required": 15,
+        "allowed_bad_grades": {
+          "4": false,
+          "5": false,
+          "INC": false
+        },
+        "maximum_family_income": 200000,
+        "total_receivable": 78000,
+        "url": "www.scholarship.com"
+      },
+      {
+        "name": "FOUNDATION SCHOLARSHIP",
+        "minimum_gwa": 2,
+        "minimum_units_required": 15,
+        "allowed_bad_grades": {
+          "4": false,
+          "5": false,
+          "INC": false
+        },
+        "maximum_family_income": 200000,
+        "total_receivable": 78000,
+        "url": "www.scholarship.com"
+      }
+]

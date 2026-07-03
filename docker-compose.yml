@@ -1,0 +1,31 @@
+version: '3.0'
+
+services:
+
+  postgres:
+    image: postgres:16.3-alpine3.18
+    restart: always
+    ports:
+      - 5432:5432
+    volumes:
+      - ~/apps/postgres:/var/lib/postgresql/data
+    hostname: scholarship-database
+    environment:
+      - POSTGRES_PASSWORD=test
+      - POSTGRES_USER=test
+      - POSTGRES_DB=test
+
+  flask-restApi:
+    build:
+      context: webscraper/
+      dockerfile: DockerFile
+    image: flask-restapi:latest
+    hostname: scholarship-api
+    depends_on:
+      - postgres
+    restart: always
+    ports:
+      - 6000:6000
+
+  
+

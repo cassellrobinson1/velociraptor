@@ -1,0 +1,8 @@
+requests
+flask
+flask_apscheduler
+pandas
+datetime
+bson
+pg_config
+psycopg2
