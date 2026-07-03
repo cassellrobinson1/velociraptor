@@ -1,14 +1,22 @@
 // Edge Function: nightly cron that enqueues deadline reminders + new-match digests.
 // Schedule via Supabase dashboard cron trigger (e.g., daily at 08:00 UTC).
+//
+// Runs with the service-role key, so it is gated by CRON_SECRET (see
+// _shared/auth.ts). Deploy with `--no-verify-jwt` and have the cron trigger
+// send `Authorization: Bearer <CRON_SECRET>`.
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.0";
+import { requireCronSecret } from "../_shared/auth.ts";
 
 const supabase = createClient(
   Deno.env.get("SUPABASE_URL")!,
   Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
 );
 
-Deno.serve(async () => {
+Deno.serve(async (req) => {
+  const unauthorized = requireCronSecret(req);
+  if (unauthorized) return unauthorized;
+
   try {
     const { data: reminders, error: remErr } = await supabase
       .rpc("enqueue_deadline_reminders");

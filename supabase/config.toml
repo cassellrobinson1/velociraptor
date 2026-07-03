@@ -57,6 +57,9 @@ enable_anonymous_sign_ins = false
 enable_manual_linking = false
 minimum_password_length = 8
 password_requirements = "letters_digits"
+# Reject passwords found in the HaveIBeenPwned breach corpus. Also enable this
+# in the Supabase dashboard (Authentication > Providers > Email) for hosted.
+enable_leaked_password_protection = true
 
 [auth.rate_limit]
 email_sent = 30

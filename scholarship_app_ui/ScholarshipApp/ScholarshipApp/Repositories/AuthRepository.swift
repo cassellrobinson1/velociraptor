@@ -73,10 +73,13 @@ final class AuthRepository: ObservableObject {
         session = nil
     }
 
-    /// Account deletion is a two-step: mark deletion server-side (RPC), then sign out.
-    /// The RPC is added in a later migration; until then this just signs out.
+    /// Requests account deletion server-side, then signs out.
+    ///
+    /// The deletion request must succeed before we sign out; otherwise the user
+    /// would be told their data was removed when it was not. Any RPC failure is
+    /// propagated so the UI can surface it and keep the session intact.
     func deleteAccount() async throws {
-        _ = try? await client.rpc("request_account_deletion").execute()
+        try await client.rpc("request_account_deletion").execute()
         try await signOut()
     }
 }

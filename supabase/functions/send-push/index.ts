@@ -2,8 +2,11 @@
 //
 // Deploy: `supabase functions deploy send-push --no-verify-jwt`
 // Schedule: create a cron trigger in the Supabase dashboard (every 5 minutes).
+// The trigger must send `Authorization: Bearer <CRON_SECRET>` — this function
+// runs with the service-role key and is gated by that shared secret.
 //
 // Required secrets (set with `supabase secrets set`):
+//   CRON_SECRET            - shared secret required on every invocation
 //   APNS_TEAM_ID           - Apple Developer team ID (10-char)
 //   APNS_KEY_ID            - APNs auth key ID
 //   APNS_PRIVATE_KEY_PEM   - .p8 key contents (PEM-formatted)
@@ -12,6 +15,7 @@
 
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.45.0";
 import { create as createJWT, getNumericDate } from "https://deno.land/x/djwt@v3.0.2/mod.ts";
+import { requireCronSecret } from "../_shared/auth.ts";
 
 interface QueueRow {
   id: string;
@@ -173,7 +177,10 @@ async function process(): Promise<{ processed: number; sent: number; failed: num
   return { processed: rows.length, sent, failed };
 }
 
-Deno.serve(async () => {
+Deno.serve(async (req) => {
+  const unauthorized = requireCronSecret(req);
+  if (unauthorized) return unauthorized;
+
   try {
     const result = await process();
     return new Response(JSON.stringify(result), {

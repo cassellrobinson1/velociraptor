@@ -30,23 +30,33 @@ Follow this once. Repeat only when you rotate keys.
 ## 3. APNs auth key
 1. In the Apple Developer portal, create an APNs Auth Key (.p8). Note the Key ID and your Team ID.
 2. Store the `.p8` contents in a password manager.
-3. Push those values into Supabase:
+3. Generate a shared secret that gates the privileged functions, and push it
+   along with the APNs values into Supabase:
    ```bash
+   CRON_SECRET="$(openssl rand -hex 32)"   # save this; the cron trigger needs it
    supabase secrets set \
+     CRON_SECRET="$CRON_SECRET" \
      APNS_TEAM_ID=... \
      APNS_KEY_ID=... \
      APNS_BUNDLE_ID=Personal.ScholarshipApp \
      APNS_ENVIRONMENT=sandbox \
      APNS_PRIVATE_KEY_PEM="$(cat AuthKey_XXXX.p8)"
    ```
-4. Deploy the Edge Functions:
+4. Deploy the Edge Functions. We pass `--no-verify-jwt` so the scheduler can
+   call them without a user JWT; the functions themselves reject any request
+   that does not present the `CRON_SECRET` (see `supabase/functions/_shared/auth.ts`),
+   so they are NOT publicly invokable.
    ```bash
    supabase functions deploy send-push --no-verify-jwt
    supabase functions deploy enqueue-reminders --no-verify-jwt
    ```
-5. In the Supabase dashboard, add cron triggers:
+5. In the Supabase dashboard, add cron triggers. Each trigger MUST send the
+   secret as a header: `Authorization: Bearer <CRON_SECRET>`.
    - `send-push` every 5 minutes
    - `enqueue-reminders` daily at 08:00 UTC
+
+   If you use `pg_cron` + `pg_net` instead of the dashboard scheduler, include
+   the same header in the `net.http_post(...)` call.
 
 ## 4. First TestFlight build
 1. Xcode > Product > Archive.

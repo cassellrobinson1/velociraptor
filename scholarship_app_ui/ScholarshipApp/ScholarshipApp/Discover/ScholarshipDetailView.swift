@@ -142,8 +142,15 @@ struct ScholarshipDetailView: View {
     }
 
     private func apply(_ s: Scholarship) async {
-        if let url = URL(string: s.applicationURL) {
+        // Only open web URLs. Guards against a poisoned row carrying a
+        // non-web scheme (e.g., javascript:, file:, a custom app scheme).
+        if let url = URL(string: s.applicationURL),
+           let scheme = url.scheme?.lowercased(),
+           scheme == "http" || scheme == "https",
+           url.host != nil {
             await UIApplication.shared.open(url)
+        } else {
+            errorMessage = "This scholarship has an invalid application link."
         }
         try? await env.scholarships.markViewed(scholarshipID: s.id)
         if var state = interactionState {

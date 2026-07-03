@@ -50,7 +50,11 @@ final class AttachmentRepository: ObservableObject {
     /// Uploads bytes to Supabase Storage and inserts a metadata row.
     func upload(data: Data, filename: String, mimeType: String, kind: String) async throws -> AttachmentRow {
         let userID = try await client.auth.session.user.id
-        let path = "\(userID.uuidString)/\(UUID().uuidString)-\(filename)"
+        // Sanitize the filename so it can't alter the storage key (path
+        // traversal, leading slashes, control chars). The user-folder prefix
+        // must stay `<user_id>/` for the storage RLS policy to match.
+        let safeName = Self.sanitizeFilename(filename)
+        let path = "\(userID.uuidString)/\(UUID().uuidString)-\(safeName)"
         _ = try await client.storage
             .from(bucket)
             .upload(path: path, file: data, options: FileOptions(contentType: mimeType, upsert: false))
@@ -68,7 +72,7 @@ final class AttachmentRepository: ObservableObject {
             user_id: userID.uuidString,
             storage_bucket: bucket,
             storage_path: path,
-            filename: filename,
+            filename: safeName,
             mime_type: mimeType,
             size_bytes: Int64(data.count),
             kind: kind
@@ -96,5 +100,21 @@ final class AttachmentRepository: ObservableObject {
         try await client.storage
             .from(row.storageBucket)
             .createSignedURL(path: row.storagePath, expiresIn: seconds)
+    }
+
+    /// Strips path separators and control characters, collapses to a safe
+    /// charset, and caps length so a filename can never escape its folder or
+    /// break the storage key.
+    static func sanitizeFilename(_ raw: String) -> String {
+        let base = (raw as NSString).lastPathComponent
+        let allowed = CharacterSet(charactersIn:
+            "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789._- ")
+        let cleaned = String(base.unicodeScalars.map { allowed.contains($0) ? Character($0) : "_" })
+            .trimmingCharacters(in: CharacterSet(charactersIn: " ._"))
+        let collapsed = cleaned.replacingOccurrences(
+            of: "_{2,}", with: "_", options: .regularExpression
+        )
+        let safe = collapsed.isEmpty ? "file" : collapsed
+        return String(safe.prefix(120))
     }
 }
