@@ -1,0 +1,24 @@
+app = "velociraptor-scraper"
+primary_region = "iad"
+
+[build]
+  dockerfile = "Dockerfile"
+
+# Scheduled machine: runs the pipeline daily at 08:00 UTC (~03:00 EST).
+# Fly.io interprets "daily" schedules on a per-machine basis and boots the
+# machine to run the entrypoint, then stops it.
+[[machines]]
+  auto_start_machines = true
+  auto_stop_machines  = true
+  min_machines_running = 0
+  processes = ["app"]
+  schedule  = "daily"
+
+[processes]
+  app = "python -m scraper.pipeline run"
+
+[deploy]
+  release_command = "python -c 'import scraper; print(scraper.__version__)'"
+
+[env]
+  PYTHONUNBUFFERED = "1"

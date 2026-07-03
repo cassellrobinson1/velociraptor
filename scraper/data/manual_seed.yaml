@@ -1,0 +1,483 @@
+# Hand-curated seed scholarships for MVP dogfooding.
+# Each entry maps to one scholarships row plus zero or more scholarship_criteria rows.
+#
+# Verify links and details before using this in production. Sources compiled from
+# public federal, state, and foundation web pages that permit direct linking.
+# Fields:
+#   name:              string, required
+#   provider:          string, optional
+#   description:       string, optional (short summary)
+#   amount_min:        number, optional (US dollars)
+#   amount_max:        number, optional (US dollars)
+#   deadline:          YYYY-MM-DD, optional (omit for rolling / ongoing)
+#   application_url:   string, required (unique)
+#   criteria:          list of {type: string, value: any}
+
+scholarships:
+  # -------------------- Federal & national --------------------
+  - name: Federal Pell Grant
+    provider: U.S. Department of Education
+    description: Need-based federal grant for undergraduate students. Award varies annually based on FAFSA data.
+    amount_min: 750
+    amount_max: 7395
+    application_url: https://studentaid.gov/understand-aid/types/grants/pell
+    criteria:
+      - { type: allowed_degree_levels, value: [associate, bachelor, certificate] }
+      - { type: max_household_income,  value: { rank: 3 } }
+
+  - name: Federal Supplemental Educational Opportunity Grant (FSEOG)
+    provider: U.S. Department of Education
+    description: Campus-based need grant for undergraduates with exceptional financial need.
+    amount_min: 100
+    amount_max: 4000
+    application_url: https://studentaid.gov/understand-aid/types/grants/fseog
+    criteria:
+      - { type: allowed_degree_levels, value: [associate, bachelor, certificate] }
+      - { type: max_household_income,  value: { rank: 2 } }
+
+  - name: TEACH Grant
+    provider: U.S. Department of Education
+    description: Grant of up to $4,000 per year for students planning to teach in a high-need field at a low-income school.
+    amount_max: 4000
+    application_url: https://studentaid.gov/understand-aid/types/grants/teach
+    criteria:
+      - { type: allowed_degree_fields, value: [education, teaching] }
+
+  - name: Iraq and Afghanistan Service Grant
+    provider: U.S. Department of Education
+    description: For students whose parent or guardian died as a result of military service in Iraq or Afghanistan after 9/11.
+    amount_max: 7395
+    application_url: https://studentaid.gov/understand-aid/types/grants/iraq-afghanistan-service
+    criteria: []
+
+  - name: AmeriCorps Segal Education Award
+    provider: AmeriCorps
+    description: Post-service education award for AmeriCorps members after completing a term of service.
+    amount_max: 7395
+    application_url: https://americorps.gov/members-volunteers/segal-americorps-education-award
+    criteria:
+      - { type: min_age, value: { value: 17 } }
+
+  # -------------------- STEM / engineering / CS --------------------
+  - name: Society of Women Engineers Scholarships
+    provider: Society of Women Engineers
+    description: Merit-based awards for female students pursuing ABET-accredited engineering, technology, or computing degrees.
+    amount_min: 1000
+    amount_max: 15000
+    deadline: 2027-02-15
+    application_url: https://swe.org/scholarships/
+    criteria:
+      - { type: allowed_genders,       value: [female, nonbinary] }
+      - { type: allowed_degree_fields, value: [engineering, computer science, technology] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+
+  - name: SMART Scholarship-for-Service Program
+    provider: U.S. Department of Defense
+    description: Full tuition, stipend, and guaranteed civilian DoD job for STEM undergrads and grads.
+    amount_min: 25000
+    amount_max: 41000
+    deadline: 2026-12-01
+    application_url: https://www.smartscholarship.org/smart
+    criteria:
+      - { type: allowed_degree_fields, value: [engineering, mathematics, physics, chemistry, biology, computer science, cybersecurity] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+
+  - name: Barry Goldwater Scholarship
+    provider: Barry Goldwater Scholarship & Excellence in Education Foundation
+    description: Prestigious award for sophomores and juniors intending research careers in natural sciences, math, or engineering.
+    amount_max: 7500
+    deadline: 2027-01-31
+    application_url: https://goldwaterscholarship.gov/
+    criteria:
+      - { type: allowed_degree_levels, value: [bachelor] }
+      - { type: allowed_degree_fields, value: [engineering, mathematics, physics, chemistry, biology, computer science] }
+      - { type: min_gpa,               value: { value: 3.7 } }
+
+  - name: NSF Graduate Research Fellowship Program (GRFP)
+    provider: National Science Foundation
+    description: Three-year fellowship for graduate students pursuing research-based master's or doctoral degrees in STEM.
+    amount_min: 34000
+    amount_max: 37000
+    deadline: 2026-10-20
+    application_url: https://www.nsfgrfp.org/
+    criteria:
+      - { type: allowed_degree_levels, value: [master, doctorate] }
+      - { type: allowed_degree_fields, value: [engineering, mathematics, physics, chemistry, biology, computer science, geoscience, psychology] }
+
+  - name: Google Generation Scholarship (Americas)
+    provider: Google
+    description: For students pursuing computer science who demonstrate leadership and are passionate about broadening participation in the field.
+    amount_max: 10000
+    deadline: 2026-12-05
+    application_url: https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship
+    criteria:
+      - { type: allowed_degree_fields, value: [computer science, computer engineering] }
+
+  # -------------------- Diversity & identity --------------------
+  - name: Hispanic Scholarship Fund General Scholarship
+    provider: Hispanic Scholarship Fund
+    description: For students of Hispanic heritage pursuing an undergraduate or graduate degree at an accredited U.S. institution.
+    amount_min: 500
+    amount_max: 5000
+    deadline: 2027-02-15
+    application_url: https://www.hsf.net/scholarship
+    criteria:
+      - { type: allowed_ethnicities, value: [hispanic, latino, latina] }
+      - { type: min_gpa,             value: { value: 3.0 } }
+
+  - name: United Negro College Fund (UNCF) General Scholarship
+    provider: UNCF
+    description: Umbrella application matching students with dozens of UNCF-administered scholarships.
+    amount_min: 500
+    amount_max: 15000
+    application_url: https://uncf.org/scholarships
+    criteria:
+      - { type: allowed_ethnicities, value: [black, african american] }
+      - { type: min_gpa,             value: { value: 2.5 } }
+
+  - name: American Indian College Fund Full Circle Scholarship
+    provider: American Indian College Fund
+    description: For enrolled tribal members pursuing undergraduate or graduate degrees.
+    amount_min: 1000
+    amount_max: 10000
+    deadline: 2027-05-31
+    application_url: https://collegefund.org/students/scholarships/
+    criteria:
+      - { type: allowed_ethnicities, value: [native american, american indian, alaska native] }
+
+  - name: Asian & Pacific Islander American Scholarship Fund
+    provider: APIA Scholars
+    description: For Asian and Pacific Islander American students pursuing a college education.
+    amount_min: 2500
+    amount_max: 20000
+    deadline: 2027-01-16
+    application_url: https://apiascholars.org/scholarship/apia-scholarship/
+    criteria:
+      - { type: allowed_ethnicities, value: [asian, pacific islander, aapi] }
+
+  - name: Point Foundation LGBTQ Scholarship
+    provider: Point Foundation
+    description: For LGBTQ+ students who show leadership and academic achievement.
+    amount_max: 10000
+    deadline: 2027-01-27
+    application_url: https://pointfoundation.org/point-apply/
+    criteria: []
+
+  # -------------------- First-gen & need-based --------------------
+  - name: Jack Kent Cooke Undergraduate Transfer Scholarship
+    provider: Jack Kent Cooke Foundation
+    description: For high-achieving community college students with financial need transferring to a four-year school.
+    amount_max: 55000
+    deadline: 2027-01-11
+    application_url: https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/
+    criteria:
+      - { type: allowed_degree_levels, value: [bachelor] }
+      - { type: min_gpa,               value: { value: 3.5 } }
+      - { type: max_household_income,  value: { rank: 4 } }
+
+  - name: Coca-Cola Scholars Program
+    provider: The Coca-Cola Scholars Foundation
+    description: Achievement-based scholarship awarded to 150 high school seniors each year.
+    amount_max: 20000
+    deadline: 2026-10-31
+    application_url: https://www.coca-colascholarsfoundation.org/apply/
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+      - { type: max_age,               value: { value: 18 } }
+
+  - name: Horatio Alger National Scholarship
+    provider: Horatio Alger Association
+    description: For high school seniors who have faced significant adversity and demonstrate financial need.
+    amount_max: 25000
+    deadline: 2026-10-25
+    application_url: https://scholars.horatioalger.org/scholarships/
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: min_gpa,               value: { value: 2.0 } }
+      - { type: max_household_income,  value: { rank: 4 } }
+
+  - name: QuestBridge National College Match
+    provider: QuestBridge
+    description: Matches high-achieving low-income high school seniors with full four-year scholarships to partner colleges.
+    amount_max: 250000
+    deadline: 2026-09-26
+    application_url: https://www.questbridge.org/high-school-students/national-college-match
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: max_household_income,  value: { rank: 3 } }
+
+  - name: I'm First! Scholarship (Center for Student Opportunity)
+    provider: Center for Student Opportunity
+    description: For students who are the first in their family to attend college.
+    amount_max: 2500
+    application_url: https://www.imfirst.org/
+    criteria:
+      - { type: first_gen_only, value: true }
+
+  # -------------------- Veterans & military --------------------
+  - name: Post-9/11 GI Bill (Chapter 33)
+    provider: U.S. Department of Veterans Affairs
+    description: Covers tuition, fees, housing allowance, and books for eligible veterans.
+    amount_max: 100000
+    application_url: https://www.va.gov/education/about-gi-bill-benefits/post-9-11/
+    criteria:
+      - { type: veteran_only, value: true }
+
+  - name: Pat Tillman Foundation Scholarship
+    provider: Pat Tillman Foundation
+    description: Named a Tillman Scholar; supports veterans, active-duty service members, and spouses pursuing higher education.
+    amount_min: 5000
+    amount_max: 15000
+    deadline: 2027-02-08
+    application_url: https://pattillmanfoundation.org/apply-to-be-a-scholar/
+    criteria:
+      - { type: veteran_only, value: true }
+
+  - name: AMVETS National Scholarship
+    provider: American Veterans (AMVETS)
+    description: For veterans, active-duty military, and their children and grandchildren.
+    amount_max: 4000
+    deadline: 2027-04-30
+    application_url: https://amvets.org/scholarships/
+    criteria:
+      - { type: veteran_only, value: true }
+
+  # -------------------- Disability-focused --------------------
+  - name: Google Lime Scholarship
+    provider: Google / Lime Connect
+    description: For students with visible or invisible disabilities pursuing a degree in computer science or a related field.
+    amount_max: 10000
+    deadline: 2026-12-05
+    application_url: https://www.limeconnect.com/programs/page/google-lime-scholarship
+    criteria:
+      - { type: disability_only,        value: true }
+      - { type: allowed_degree_fields,  value: [computer science, computer engineering] }
+
+  - name: Microsoft Disability Scholarship
+    provider: Microsoft
+    description: For high school seniors with a disability planning to attend an accredited university.
+    amount_max: 20000
+    deadline: 2027-03-01
+    application_url: https://www.microsoft.com/en-us/diversity/programs/students/disability-scholarship.aspx
+    criteria:
+      - { type: disability_only,       value: true }
+      - { type: allowed_degree_levels, value: [high_school] }
+
+  - name: National Federation of the Blind Scholarship Program
+    provider: National Federation of the Blind
+    description: For legally blind students pursuing full-time postsecondary study in the United States.
+    amount_min: 3000
+    amount_max: 12000
+    deadline: 2027-03-31
+    application_url: https://nfb.org/programs-services/scholarships
+    criteria:
+      - { type: disability_only, value: true }
+
+  # -------------------- Athletics --------------------
+  - name: NCAA Postgraduate Scholarship
+    provider: NCAA
+    description: One-time award for student-athletes who plan to attend graduate school.
+    amount_max: 10000
+    deadline: 2027-01-17
+    application_url: https://www.ncaa.org/sports/2018/9/28/postgraduate-scholarship-program.aspx
+    criteria:
+      - { type: allowed_degree_levels, value: [bachelor] }
+      - { type: min_gpa,               value: { value: 3.2 } }
+      - { type: required_sports,       value: [football, basketball, soccer, baseball, softball, volleyball, tennis, track, swimming, wrestling, golf, lacrosse, gymnastics, cross country, rowing, hockey] }
+
+  - name: Foot Locker Scholar Athletes
+    provider: Foot Locker Foundation
+    description: For student-athletes who show leadership on and off the field.
+    amount_max: 25000
+    deadline: 2027-01-05
+    application_url: https://footlockerscholarathletes.com/
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+
+  # -------------------- State-based examples --------------------
+  - name: California Middle Class Scholarship
+    provider: California Student Aid Commission
+    description: For California undergrads at UC and CSU campuses with family income and assets below the annual cap.
+    amount_max: 8000
+    application_url: https://www.csac.ca.gov/middle-class-scholarship
+    criteria:
+      - { type: allowed_states,      value: [CA] }
+      - { type: max_household_income, value: { rank: 5 } }
+
+  - name: Cal Grant (California)
+    provider: California Student Aid Commission
+    description: Need-based grant for California residents attending qualifying California colleges.
+    amount_max: 14226
+    application_url: https://www.csac.ca.gov/cal-grants
+    criteria:
+      - { type: allowed_states,      value: [CA] }
+      - { type: max_household_income, value: { rank: 4 } }
+
+  - name: Texas TEXAS Grant
+    provider: Texas Higher Education Coordinating Board
+    description: Need-based grant for Texas residents attending public Texas universities.
+    amount_max: 5537
+    application_url: https://www.highered.texas.gov/our-work/supporting-our-students/paying-for-college/financial-aid-programs/toward-excellence-access-success-texas-grant-program/
+    criteria:
+      - { type: allowed_states,      value: [TX] }
+      - { type: max_household_income, value: { rank: 4 } }
+
+  - name: New York State TAP Grant
+    provider: New York State Higher Education Services Corp.
+    description: Tuition Assistance Program for New York residents attending in-state schools.
+    amount_min: 500
+    amount_max: 5665
+    application_url: https://www.hesc.ny.gov/pay-for-college/apply-for-financial-aid/nys-tap.html
+    criteria:
+      - { type: allowed_states,      value: [NY] }
+      - { type: max_household_income, value: { rank: 5 } }
+
+  - name: Georgia HOPE Scholarship
+    provider: Georgia Student Finance Commission
+    description: Merit-based scholarship for Georgia residents attending eligible Georgia colleges.
+    amount_max: 8250
+    application_url: https://gsfc.georgia.gov/hope-scholarship
+    criteria:
+      - { type: allowed_states, value: [GA] }
+      - { type: min_gpa,        value: { value: 3.0 } }
+
+  - name: Florida Bright Futures Academic Scholars
+    provider: Florida Department of Education
+    description: Merit-based scholarship for Florida residents attending Florida institutions.
+    amount_max: 6900
+    application_url: https://www.floridastudentfinancialaidsg.org/SAPBFMain/SAPBFMain
+    criteria:
+      - { type: allowed_states, value: [FL] }
+      - { type: min_gpa,        value: { value: 3.5 } }
+
+  - name: Illinois MAP Grant
+    provider: Illinois Student Assistance Commission
+    description: Need-based grant for Illinois residents at approved Illinois institutions.
+    amount_max: 8508
+    application_url: https://www.isac.org/students/before-college/financial-aid-planning/grants/monetary-award-program-(map)-grant/
+    criteria:
+      - { type: allowed_states,      value: [IL] }
+      - { type: max_household_income, value: { rank: 4 } }
+
+  - name: Ohio College Opportunity Grant
+    provider: Ohio Department of Higher Education
+    description: Need-based grant for Ohio residents at eligible Ohio colleges.
+    amount_max: 4000
+    application_url: https://www.ohiohighered.org/ocog
+    criteria:
+      - { type: allowed_states,      value: [OH] }
+      - { type: max_household_income, value: { rank: 3 } }
+
+  # -------------------- Field-specific --------------------
+  - name: American Nurses Foundation Scholarship
+    provider: American Nurses Foundation
+    description: For nursing students at accredited U.S. programs.
+    amount_max: 5000
+    deadline: 2027-05-30
+    application_url: https://www.nursingworld.org/foundation/programs/scholarships/
+    criteria:
+      - { type: allowed_degree_fields, value: [nursing] }
+
+  - name: American Bar Association Legal Opportunity Scholarship
+    provider: American Bar Association
+    description: For racial and ethnic minority students entering their first year of law school.
+    amount_max: 15000
+    deadline: 2027-03-01
+    application_url: https://www.americanbar.org/groups/diversity/racial_ethnic_diversity/projects_initiatives/legal-opportunity-scholarship/
+    criteria:
+      - { type: allowed_degree_fields, value: [law] }
+      - { type: allowed_ethnicities,   value: [black, african american, hispanic, latino, native american, asian, pacific islander, aapi] }
+
+  - name: SME Education Foundation Scholarships
+    provider: SME Education Foundation
+    description: Awards for students pursuing manufacturing and engineering degrees.
+    amount_min: 1000
+    amount_max: 5000
+    deadline: 2027-02-01
+    application_url: https://www.smeef.org/get-a-scholarship/
+    criteria:
+      - { type: allowed_degree_fields, value: [manufacturing, engineering, industrial] }
+
+  - name: NAACP Agnes Jones Jackson Scholarship
+    provider: NAACP
+    description: For students under age 25 pursuing an undergraduate or graduate degree.
+    amount_max: 2000
+    deadline: 2027-04-30
+    application_url: https://naacp.org/find-resources/scholarships-awards-internships/scholarships
+    criteria:
+      - { type: max_age, value: { value: 25 } }
+      - { type: min_gpa, value: { value: 2.5 } }
+
+  - name: AICPA Scholarship for Minority Accounting Students
+    provider: American Institute of CPAs
+    description: For students of color pursuing accounting degrees.
+    amount_max: 5000
+    deadline: 2027-03-01
+    application_url: https://www.aicpa.org/membership/join/aicpa-scholarship.html
+    criteria:
+      - { type: allowed_degree_fields, value: [accounting, finance] }
+      - { type: allowed_ethnicities,   value: [black, african american, hispanic, latino, native american, asian, pacific islander, aapi] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+
+  # -------------------- Community service & leadership --------------------
+  - name: Prudential Emerging Visionaries
+    provider: Prudential Financial
+    description: For young people (14-18) using creative solutions to solve financial or societal problems.
+    amount_max: 15000
+    deadline: 2026-11-05
+    application_url: https://www.prudential.com/links/about/emerging-visionaries
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: min_age,               value: { value: 14 } }
+      - { type: max_age,               value: { value: 18 } }
+
+  - name: GE-Reagan Foundation Scholarship
+    provider: The Ronald Reagan Presidential Foundation
+    description: Recognizes exceptional community leaders among high school seniors.
+    amount_max: 10000
+    deadline: 2027-01-04
+    application_url: https://www.reaganfoundation.org/education/scholarship-programs/ge-reagan-foundation-scholarship-program/
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+
+  - name: Dell Scholars Program
+    provider: Michael & Susan Dell Foundation
+    description: For students who show grit, determination, and financial need.
+    amount_max: 20000
+    deadline: 2026-12-01
+    application_url: https://www.dellscholars.org/
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+      - { type: min_gpa,               value: { value: 2.4 } }
+      - { type: max_household_income,  value: { rank: 3 } }
+
+  - name: Elks National Foundation Most Valuable Student
+    provider: Elks National Foundation
+    description: 500 scholarships awarded each year to graduating high school seniors.
+    amount_max: 50000
+    deadline: 2026-11-15
+    application_url: https://www.elks.org/scholars/scholarships/mvs.cfm
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school] }
+
+  # -------------------- Rolling / ongoing --------------------
+  - name: Buick Achievers Scholarship
+    provider: General Motors Foundation
+    description: For students who have overcome personal, academic, or financial obstacles.
+    amount_max: 25000
+    application_url: https://www.buickachievers.com/
+    criteria:
+      - { type: allowed_degree_levels, value: [high_school, bachelor] }
+      - { type: min_gpa,               value: { value: 3.0 } }
+
+  - name: Doodle for Google
+    provider: Google
+    description: K-12 art contest that awards college scholarships for winning doodles.
+    amount_max: 55000
+    application_url: https://doodles.google.com/d4g/
+    criteria:
+      - { type: min_age, value: { value: 5 } }
+      - { type: max_age, value: { value: 18 } }

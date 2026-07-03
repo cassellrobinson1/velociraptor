@@ -7,16 +7,48 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		044BDE96F7AFB141445E5A59 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0ECCA1DABD6FD2108666CAB /* RootView.swift */; };
+		0D7AD90C5D440F09E20E7F84 /* EssayEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD4C69E04B3DB639A0081B7 /* EssayEditorView.swift */; };
+		1870E95314C16CAF3495DC7D /* SecretsProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 815D804E76BA744C9EA56696 /* SecretsProvider.swift */; };
+		2A8BF53D848A9342C92D3BDB /* ScholarshipInteraction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E16AD6B98FC8E31D1E17446 /* ScholarshipInteraction.swift */; };
+		2C49B46C759E178139093BE2 /* ProfileRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C2D41DE19AF8029ADD3522 /* ProfileRepository.swift */; };
+		2C54688C1E3A34184E756F97 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA8051F37E686F025434316C /* ProfileView.swift */; };
+		3200FAF07F8A7A4CC2565040 /* ScholarshipDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 156F4BFA42C4AB03BD9D05DD /* ScholarshipDetailView.swift */; };
+		3723F3431D3664F78F215775 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1D68623093C0AF9E27806D /* OnboardingFlowView.swift */; };
+		3C493023B0A0C72EE50AA3CB /* DiscoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D460AAC629D22906378026E4 /* DiscoverView.swift */; };
+		41D0B49197E03683BF5A7D35 /* EssaysListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 856A8AF2966A7E89D9161C13 /* EssaysListView.swift */; };
+		47085FA9F098E0550708BD9E /* ScholarshipRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E771702F228ECE4DDEF5BCF /* ScholarshipRepository.swift */; };
+		5C7AB9D7C9AF5FA0C13C5D46 /* EssaysViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A8CD93AACF83DADFE24ECED /* EssaysViewModel.swift */; };
+		5D975AA70D3F9A5EBF098534 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 611FFD62F9C9ABA7BD22FDAE /* AuthView.swift */; };
 		5F1AF49E2B46650C0050D2C2 /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F1AF49D2B46650C0050D2C2 /* SplashScreenView.swift */; };
-		5F53E6A22BA169C1003F0D85 /* Scholarship.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F53E6A12BA169C1003F0D85 /* Scholarship.swift */; };
-		5FEEA4EB2BA2703F00D8B0CD /* ScholarshipCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEEA4EA2BA2703F00D8B0CD /* ScholarshipCard.swift */; };
 		5FEF7C592AA232D1002DA689 /* ScholarshipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEF7C582AA232D1002DA689 /* ScholarshipApp.swift */; };
-		5FEF7C5B2AA232D1002DA689 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEF7C5A2AA232D1002DA689 /* ContentView.swift */; };
 		5FEF7C5D2AA232D4002DA689 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5FEF7C5C2AA232D4002DA689 /* Assets.xcassets */; };
 		5FEF7C602AA232D4002DA689 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5FEF7C5F2AA232D4002DA689 /* Preview Assets.xcassets */; };
 		5FEF7C6A2AA232D4002DA689 /* ScholarshipAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEF7C692AA232D4002DA689 /* ScholarshipAppTests.swift */; };
 		5FEF7C742AA232D4002DA689 /* ScholarshipAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEF7C732AA232D4002DA689 /* ScholarshipAppUITests.swift */; };
 		5FEF7C762AA232D4002DA689 /* ScholarshipAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FEF7C752AA232D4002DA689 /* ScholarshipAppUITestsLaunchTests.swift */; };
+		65835BEC57F497D09B3F26F3 /* DiscoverViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30511C1D33C3E4DAB2A18E41 /* DiscoverViewModel.swift */; };
+		6C5DDA6A2DCADA3DD3E77C2E /* ScholarshipCriterion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24428C75F37AA00E0A02289C /* ScholarshipCriterion.swift */; };
+		6FE4AB33804625B48FCB4447 /* FavoritesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 100F6DDF85005D2492392F3E /* FavoritesViewModel.swift */; };
+		75F5C78B641B385D3029BE44 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AED737F02A1BEE0F5E2A06 /* UserProfile.swift */; };
+		7F81C42E2320F7D00FD81821 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8FF5A470C39A600EE701EB5B /* Supabase */; };
+		826C009322D620A9B620FACE /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D012A4441D155699FB813820 /* AuthViewModel.swift */; };
+		8A1ED6BD57F51C77BB62C1AD /* AttachmentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56A0C793C9559B5C30281458 /* AttachmentRepository.swift */; };
+		8C324326099402925728284D /* BadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3564C99876AA21163B7DA8 /* BadgeView.swift */; };
+		908A73DD3B873728C32BD098 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95CEE6B2A022B896C0C04990 /* MainTabView.swift */; };
+		A912E39F4B02ADD2000D1754 /* EssayRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 630AC7C17E57B8899C6BF638 /* EssayRepository.swift */; };
+		AAAFA45E9F83B8304685BC27 /* Scholarship.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0134B1CD3EBD6FD5C951F2A7 /* Scholarship.swift */; };
+		B634191F0AFBCA30200A4F20 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC38D72D8DF9E472034EEDF /* OnboardingViewModel.swift */; };
+		B9CBC590B37B2E7CE8CB8DC3 /* Essay.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2B77E085822EF2DC827516A /* Essay.swift */; };
+		BC60F9EECA5243ECF23261A8 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87367EED6193471B4A6B402A /* ProfileViewModel.swift */; };
+		C00DF8CA2451822AA1154E00 /* PushService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D41FFDAD947830F9228E357A /* PushService.swift */; };
+		C6D59A13B98694A7372EA015 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD4E8E5B04CA30FD70D715FF /* FavoritesView.swift */; };
+		D26702C7C41ED6E75D7F2F7E /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EA37173B477FFD8C3A0055C /* AppEnvironment.swift */; };
+		D3001DF017875A17DE842D57 /* ScholarshipCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C410D3615014D6EAE9D1547C /* ScholarshipCard.swift */; };
+		E1114587BF4E2CE76F8FFE33 /* AnalyticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BA056DA127928864B0EBDF1 /* AnalyticsService.swift */; };
+		EB05C04A83E517CBFADC8726 /* AuthRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 567C35FBC31720401CAAAA7F /* AuthRepository.swift */; };
+		F2FF8A76141F4BE5BF060C15 /* CrashReporting.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5AAD7AB8E460051A6E31567 /* CrashReporting.swift */; };
+		F576CDD4074E40CC71717B73 /* SupabaseClientProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84A8DD2714054FC9E358DCD1 /* SupabaseClientProvider.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,12 +69,22 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0134B1CD3EBD6FD5C951F2A7 /* Scholarship.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Scholarship.swift; sourceTree = "<group>"; };
+		100F6DDF85005D2492392F3E /* FavoritesViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FavoritesViewModel.swift; sourceTree = "<group>"; };
+		156F4BFA42C4AB03BD9D05DD /* ScholarshipDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScholarshipDetailView.swift; sourceTree = "<group>"; };
+		1CC38D72D8DF9E472034EEDF /* OnboardingViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		24428C75F37AA00E0A02289C /* ScholarshipCriterion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScholarshipCriterion.swift; sourceTree = "<group>"; };
+		2BA056DA127928864B0EBDF1 /* AnalyticsService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AnalyticsService.swift; sourceTree = "<group>"; };
+		2DD4C69E04B3DB639A0081B7 /* EssayEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssayEditorView.swift; sourceTree = "<group>"; };
+		30511C1D33C3E4DAB2A18E41 /* DiscoverViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiscoverViewModel.swift; sourceTree = "<group>"; };
+		3E771702F228ECE4DDEF5BCF /* ScholarshipRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScholarshipRepository.swift; sourceTree = "<group>"; };
+		4E16AD6B98FC8E31D1E17446 /* ScholarshipInteraction.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScholarshipInteraction.swift; sourceTree = "<group>"; };
+		4EA37173B477FFD8C3A0055C /* AppEnvironment.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		567C35FBC31720401CAAAA7F /* AuthRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthRepository.swift; sourceTree = "<group>"; };
+		56A0C793C9559B5C30281458 /* AttachmentRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AttachmentRepository.swift; sourceTree = "<group>"; };
 		5F1AF49D2B46650C0050D2C2 /* SplashScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreenView.swift; sourceTree = "<group>"; };
-		5F53E6A12BA169C1003F0D85 /* Scholarship.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scholarship.swift; sourceTree = "<group>"; };
-		5FEEA4EA2BA2703F00D8B0CD /* ScholarshipCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScholarshipCard.swift; sourceTree = "<group>"; };
 		5FEF7C552AA232D1002DA689 /* ScholarshipApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScholarshipApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5FEF7C582AA232D1002DA689 /* ScholarshipApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScholarshipApp.swift; sourceTree = "<group>"; };
-		5FEF7C5A2AA232D1002DA689 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		5FEF7C5C2AA232D4002DA689 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5FEF7C5F2AA232D4002DA689 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		5FEF7C652AA232D4002DA689 /* ScholarshipAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScholarshipAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -50,6 +92,28 @@
 		5FEF7C6F2AA232D4002DA689 /* ScholarshipAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ScholarshipAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5FEF7C732AA232D4002DA689 /* ScholarshipAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScholarshipAppUITests.swift; sourceTree = "<group>"; };
 		5FEF7C752AA232D4002DA689 /* ScholarshipAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScholarshipAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		60AED737F02A1BEE0F5E2A06 /* UserProfile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		611FFD62F9C9ABA7BD22FDAE /* AuthView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		630AC7C17E57B8899C6BF638 /* EssayRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssayRepository.swift; sourceTree = "<group>"; };
+		64C2D41DE19AF8029ADD3522 /* ProfileRepository.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProfileRepository.swift; sourceTree = "<group>"; };
+		815D804E76BA744C9EA56696 /* SecretsProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SecretsProvider.swift; sourceTree = "<group>"; };
+		84A8DD2714054FC9E358DCD1 /* SupabaseClientProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SupabaseClientProvider.swift; sourceTree = "<group>"; };
+		856A8AF2966A7E89D9161C13 /* EssaysListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssaysListView.swift; sourceTree = "<group>"; };
+		87367EED6193471B4A6B402A /* ProfileViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		95CEE6B2A022B896C0C04990 /* MainTabView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		9A8CD93AACF83DADFE24ECED /* EssaysViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssaysViewModel.swift; sourceTree = "<group>"; };
+		A0ECCA1DABD6FD2108666CAB /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		AA8051F37E686F025434316C /* ProfileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		AF3564C99876AA21163B7DA8 /* BadgeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BadgeView.swift; sourceTree = "<group>"; };
+		BD4E8E5B04CA30FD70D715FF /* FavoritesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		BE1D68623093C0AF9E27806D /* OnboardingFlowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		C410D3615014D6EAE9D1547C /* ScholarshipCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScholarshipCard.swift; sourceTree = "<group>"; };
+		D012A4441D155699FB813820 /* AuthViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		D41FFDAD947830F9228E357A /* PushService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PushService.swift; sourceTree = "<group>"; };
+		D460AAC629D22906378026E4 /* DiscoverView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DiscoverView.swift; sourceTree = "<group>"; };
+		D5AAD7AB8E460051A6E31567 /* CrashReporting.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CrashReporting.swift; sourceTree = "<group>"; };
+		E2B77E085822EF2DC827516A /* Essay.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Essay.swift; sourceTree = "<group>"; };
+		FC5B7C8832F73530774CB196 /* ScholarshipApp.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = ScholarshipApp.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,6 +121,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7F81C42E2320F7D00FD81821 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -77,10 +142,47 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		12925CE7158AC8A920714CCF /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				BE1D68623093C0AF9E27806D /* OnboardingFlowView.swift */,
+				1CC38D72D8DF9E472034EEDF /* OnboardingViewModel.swift */,
+			);
+			name = Onboarding;
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		24BC3ACF23A415BC38F0893A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4EA37173B477FFD8C3A0055C /* AppEnvironment.swift */,
+				A0ECCA1DABD6FD2108666CAB /* RootView.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		434AF832511491AC35744F7C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				84A8DD2714054FC9E358DCD1 /* SupabaseClientProvider.swift */,
+				815D804E76BA744C9EA56696 /* SecretsProvider.swift */,
+				D41FFDAD947830F9228E357A /* PushService.swift */,
+				2BA056DA127928864B0EBDF1 /* AnalyticsService.swift */,
+				D5AAD7AB8E460051A6E31567 /* CrashReporting.swift */,
+			);
+			name = Services;
+			path = Services;
+			sourceTree = "<group>";
+		};
 		5F53E6A02BA16999003F0D85 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				5F53E6A12BA169C1003F0D85 /* Scholarship.swift */,
+				60AED737F02A1BEE0F5E2A06 /* UserProfile.swift */,
+				0134B1CD3EBD6FD5C951F2A7 /* Scholarship.swift */,
+				24428C75F37AA00E0A02289C /* ScholarshipCriterion.swift */,
+				E2B77E085822EF2DC827516A /* Essay.swift */,
+				4E16AD6B98FC8E31D1E17446 /* ScholarshipInteraction.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -88,7 +190,8 @@
 		5FEEA4E92BA269C400D8B0CD /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				5FEEA4EA2BA2703F00D8B0CD /* ScholarshipCard.swift */,
+				C410D3615014D6EAE9D1547C /* ScholarshipCard.swift */,
+				AF3564C99876AA21163B7DA8 /* BadgeView.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -122,6 +225,17 @@
 				5F53E6A02BA16999003F0D85 /* Models */,
 				5FEF7C5C2AA232D4002DA689 /* Assets.xcassets */,
 				5FEF7C5E2AA232D4002DA689 /* Preview Content */,
+				24BC3ACF23A415BC38F0893A /* App */,
+				9DE6A542DB0C747C33DF52E0 /* Auth */,
+				12925CE7158AC8A920714CCF /* Onboarding */,
+				B098C37D5AC87E8A6DD40983 /* Main */,
+				AB815D62EEBBD408238BB1DF /* Discover */,
+				91DAD2B79CC0702EAFC588AB /* Favorites */,
+				866A5801770357CDFB6BBF98 /* Essays */,
+				E6D58CD9EDFEB1E5210D1917 /* Profile */,
+				FA0996C22888EA01D583F2CE /* Repositories */,
+				434AF832511491AC35744F7C /* Services */,
+				FC5B7C8832F73530774CB196 /* ScholarshipApp.entitlements */,
 			);
 			path = ScholarshipApp;
 			sourceTree = "<group>";
@@ -154,10 +268,83 @@
 		5FEF7C822AA2385E002DA689 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				5FEF7C5A2AA232D1002DA689 /* ContentView.swift */,
 				5F1AF49D2B46650C0050D2C2 /* SplashScreenView.swift */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		866A5801770357CDFB6BBF98 /* Essays */ = {
+			isa = PBXGroup;
+			children = (
+				856A8AF2966A7E89D9161C13 /* EssaysListView.swift */,
+				2DD4C69E04B3DB639A0081B7 /* EssayEditorView.swift */,
+				9A8CD93AACF83DADFE24ECED /* EssaysViewModel.swift */,
+			);
+			name = Essays;
+			path = Essays;
+			sourceTree = "<group>";
+		};
+		91DAD2B79CC0702EAFC588AB /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				BD4E8E5B04CA30FD70D715FF /* FavoritesView.swift */,
+				100F6DDF85005D2492392F3E /* FavoritesViewModel.swift */,
+			);
+			name = Favorites;
+			path = Favorites;
+			sourceTree = "<group>";
+		};
+		9DE6A542DB0C747C33DF52E0 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				611FFD62F9C9ABA7BD22FDAE /* AuthView.swift */,
+				D012A4441D155699FB813820 /* AuthViewModel.swift */,
+			);
+			name = Auth;
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		AB815D62EEBBD408238BB1DF /* Discover */ = {
+			isa = PBXGroup;
+			children = (
+				D460AAC629D22906378026E4 /* DiscoverView.swift */,
+				30511C1D33C3E4DAB2A18E41 /* DiscoverViewModel.swift */,
+				156F4BFA42C4AB03BD9D05DD /* ScholarshipDetailView.swift */,
+			);
+			name = Discover;
+			path = Discover;
+			sourceTree = "<group>";
+		};
+		B098C37D5AC87E8A6DD40983 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				95CEE6B2A022B896C0C04990 /* MainTabView.swift */,
+			);
+			name = Main;
+			path = Main;
+			sourceTree = "<group>";
+		};
+		E6D58CD9EDFEB1E5210D1917 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				AA8051F37E686F025434316C /* ProfileView.swift */,
+				87367EED6193471B4A6B402A /* ProfileViewModel.swift */,
+			);
+			name = Profile;
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		FA0996C22888EA01D583F2CE /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				567C35FBC31720401CAAAA7F /* AuthRepository.swift */,
+				64C2D41DE19AF8029ADD3522 /* ProfileRepository.swift */,
+				3E771702F228ECE4DDEF5BCF /* ScholarshipRepository.swift */,
+				630AC7C17E57B8899C6BF638 /* EssayRepository.swift */,
+				56A0C793C9559B5C30281458 /* AttachmentRepository.swift */,
+			);
+			name = Repositories;
+			path = Repositories;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -176,6 +363,9 @@
 			dependencies = (
 			);
 			name = ScholarshipApp;
+			packageProductDependencies = (
+				8FF5A470C39A600EE701EB5B /* Supabase */,
+			);
 			productName = ScholarshipApp;
 			productReference = 5FEF7C552AA232D1002DA689 /* ScholarshipApp.app */;
 			productType = "com.apple.product-type.application";
@@ -228,6 +418,14 @@
 				TargetAttributes = {
 					5FEF7C542AA232D1002DA689 = {
 						CreatedOnToolsVersion = 14.3.1;
+						SystemCapabilities = {
+							com.apple.Push = {
+								enabled = 1;
+							};
+							com.apple.developer.applesignin = {
+								enabled = 1;
+							};
+						};
 					};
 					5FEF7C642AA232D4002DA689 = {
 						CreatedOnToolsVersion = 14.3.1;
@@ -248,6 +446,9 @@
 				Base,
 			);
 			mainGroup = 5FEF7C4C2AA232D1002DA689;
+			packageReferences = (
+				75A96CA36127B0A809A030D7 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			productRefGroup = 5FEF7C562AA232D1002DA689 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -290,11 +491,42 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5FEF7C5B2AA232D1002DA689 /* ContentView.swift in Sources */,
-				5FEEA4EB2BA2703F00D8B0CD /* ScholarshipCard.swift in Sources */,
 				5FEF7C592AA232D1002DA689 /* ScholarshipApp.swift in Sources */,
-				5F53E6A22BA169C1003F0D85 /* Scholarship.swift in Sources */,
 				5F1AF49E2B46650C0050D2C2 /* SplashScreenView.swift in Sources */,
+				D26702C7C41ED6E75D7F2F7E /* AppEnvironment.swift in Sources */,
+				044BDE96F7AFB141445E5A59 /* RootView.swift in Sources */,
+				5D975AA70D3F9A5EBF098534 /* AuthView.swift in Sources */,
+				826C009322D620A9B620FACE /* AuthViewModel.swift in Sources */,
+				3723F3431D3664F78F215775 /* OnboardingFlowView.swift in Sources */,
+				B634191F0AFBCA30200A4F20 /* OnboardingViewModel.swift in Sources */,
+				908A73DD3B873728C32BD098 /* MainTabView.swift in Sources */,
+				3C493023B0A0C72EE50AA3CB /* DiscoverView.swift in Sources */,
+				65835BEC57F497D09B3F26F3 /* DiscoverViewModel.swift in Sources */,
+				3200FAF07F8A7A4CC2565040 /* ScholarshipDetailView.swift in Sources */,
+				C6D59A13B98694A7372EA015 /* FavoritesView.swift in Sources */,
+				6FE4AB33804625B48FCB4447 /* FavoritesViewModel.swift in Sources */,
+				41D0B49197E03683BF5A7D35 /* EssaysListView.swift in Sources */,
+				0D7AD90C5D440F09E20E7F84 /* EssayEditorView.swift in Sources */,
+				5C7AB9D7C9AF5FA0C13C5D46 /* EssaysViewModel.swift in Sources */,
+				2C54688C1E3A34184E756F97 /* ProfileView.swift in Sources */,
+				BC60F9EECA5243ECF23261A8 /* ProfileViewModel.swift in Sources */,
+				EB05C04A83E517CBFADC8726 /* AuthRepository.swift in Sources */,
+				2C49B46C759E178139093BE2 /* ProfileRepository.swift in Sources */,
+				47085FA9F098E0550708BD9E /* ScholarshipRepository.swift in Sources */,
+				A912E39F4B02ADD2000D1754 /* EssayRepository.swift in Sources */,
+				8A1ED6BD57F51C77BB62C1AD /* AttachmentRepository.swift in Sources */,
+				F576CDD4074E40CC71717B73 /* SupabaseClientProvider.swift in Sources */,
+				1870E95314C16CAF3495DC7D /* SecretsProvider.swift in Sources */,
+				C00DF8CA2451822AA1154E00 /* PushService.swift in Sources */,
+				E1114587BF4E2CE76F8FFE33 /* AnalyticsService.swift in Sources */,
+				F2FF8A76141F4BE5BF060C15 /* CrashReporting.swift in Sources */,
+				D3001DF017875A17DE842D57 /* ScholarshipCard.swift in Sources */,
+				8C324326099402925728284D /* BadgeView.swift in Sources */,
+				75F5C78B641B385D3029BE44 /* UserProfile.swift in Sources */,
+				AAAFA45E9F83B8304685BC27 /* Scholarship.swift in Sources */,
+				6C5DDA6A2DCADA3DD3E77C2E /* ScholarshipCriterion.swift in Sources */,
+				B9CBC590B37B2E7CE8CB8DC3 /* Essay.swift in Sources */,
+				2A8BF53D848A9342C92D3BDB /* ScholarshipInteraction.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -450,6 +682,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ScholarshipApp/ScholarshipApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"ScholarshipApp/Preview Content\"";
@@ -479,6 +712,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ScholarshipApp/ScholarshipApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"ScholarshipApp/Preview Content\"";
@@ -619,6 +853,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		75A96CA36127B0A809A030D7 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8FF5A470C39A600EE701EB5B /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 75A96CA36127B0A809A030D7 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5FEF7C4D2AA232D1002DA689 /* Project object */;
 }

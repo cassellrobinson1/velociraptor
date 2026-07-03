@@ -9,6 +9,13 @@ __pycache__/
 venv/
 .env
 .env.*
+!.env.example
+
+# Supabase local dev
+supabase/.branches
+supabase/.temp
+**/supabase/logs/
+
 
 # Xcode (from scholarship_app_ui)
 xcuserdata/
